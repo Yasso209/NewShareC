@@ -11,6 +11,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import com.newsharec.app.R
 import com.newsharec.app.ui.screens.HomeScreen
+import com.newsharec.app.ui.screens.NearbyShareScreen
+import com.newsharec.app.ui.screens.ScannerScreen
 import com.newsharec.app.ui.screens.SettingsScreen
 import com.newsharec.app.ui.screens.SimpleSectionScreen
 
@@ -41,11 +43,8 @@ fun AppRoot(
     }) { padding ->
         when (selectedTab) {
             0 -> HomeScreen(Modifier.padding(padding), onOpenShare = { selectedTab = 1 })
-            1 -> SimpleSectionScreen(Modifier.padding(padding),
-                stringResource(R.string.share_title), stringResource(R.string.share_description),
-                stringResource(R.string.start_sharing))
-            2 -> SimpleSectionScreen(Modifier.padding(padding),
-                stringResource(R.string.scanner_title), stringResource(R.string.module_placeholder))
+            1 -> NearbyShareScreen(Modifier.padding(padding))
+            2 -> ScannerScreen(Modifier.padding(padding))
             3 -> SimpleSectionScreen(Modifier.padding(padding),
                 stringResource(R.string.library_title), stringResource(R.string.module_placeholder))
             else -> SettingsScreen(Modifier.padding(padding), themeMode, languageTag,
