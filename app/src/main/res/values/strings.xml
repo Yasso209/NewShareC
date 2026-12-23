@@ -37,4 +37,43 @@
     <string name="scanner_title">Scanner tools</string>
     <string name="library_title">Your library</string>
     <string name="module_placeholder">This module will be implemented in a future build.</string>
+
+    <string name="nearby_idle">Ready to discover nearby devices.</string>
+    <string name="share_screen_title">Nearby Share</string>
+    <string name="share_screen_subtitle">Transfer files directly between nearby New ShareC devices.</string>
+    <string name="nearby_searching">Making this device visible and searching nearby…</string>
+    <string name="nearby_start_failed">Could not start nearby sharing: %1$s</string>
+    <string name="nearby_permission_denied">Nearby permissions were not granted. Sharing has not started.</string>
+    <string name="nearby_confirm_code">Check that the same verification code appears on both devices.</string>
+    <string name="nearby_connected">Secure connection established.</string>
+    <string name="nearby_connection_failed">The connection was not established.</string>
+    <string name="nearby_connection_failed_detail">Connection request failed: %1$s</string>
+    <string name="nearby_disconnected">Device disconnected.</string>
+    <string name="nearby_stopped">Nearby discovery stopped.</string>
+    <string name="nearby_not_connected">Connect to a nearby device before sending files.</string>
+    <string name="nearby_receiving_file">Receiving file…</string>
+    <string name="nearby_file_saved">Saved to Downloads/New ShareC: %1$s</string>
+    <string name="nearby_save_failed">Could not save received file: %1$s</string>
+    <string name="nearby_transfer_failed">File transfer failed.</string>
+    <string name="nearby_sending_file">Sending: %1$s</string>
+    <string name="nearby_send_failed">Could not send file: %1$s</string>
+    <string name="nearby_connected_to">Connected to %1$s</string>
+    <string name="nearby_choose_files">Choose files to send</string>
+    <string name="nearby_disconnect">Disconnect</string>
+    <string name="nearby_find_devices">Find nearby devices</string>
+    <string name="nearby_stop">Stop discovery</string>
+    <string name="nearby_request_from">Connection request from %1$s</string>
+    <string name="nearby_code">Verification code: %1$s</string>
+    <string name="nearby_verify_code_hint">Compare this code with the other device. Accept only when both codes match and you recognize the device.</string>
+    <string name="nearby_request_accepted">Request accepted. Waiting for the other device…</string>
+    <string name="nearby_request_rejected">Connection request rejected.</string>
+    <string name="nearby_accept">Accept</string>
+    <string name="nearby_reject">Reject</string>
+    <string name="nearby_devices">Nearby devices</string>
+    <string name="nearby_no_devices">No devices found yet. Keep both devices nearby with New ShareC open.</string>
+    <string name="nearby_device_found">New ShareC device found</string>
+    <string name="nearby_requesting">Requesting connection to %1$s…</string>
+    <string name="nearby_connect">Connect</string>
+    <string name="nearby_safety_note">Transfers begin only after both devices accept and verify the connection code. Files are saved locally on the receiving device.</string>
+
 </resources>
