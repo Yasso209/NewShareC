@@ -1,9 +1,10 @@
 package com.newsharec.app.ui.screens
 
+import android.app.Activity
 import android.bluetooth.BluetoothManager
 import android.content.Context
 import android.content.Intent
-import android.nfc.Ndef
+import android.nfc.tech.Ndef
 import android.nfc.NdefRecord
 import android.nfc.NfcAdapter
 import android.nfc.Tag
@@ -25,7 +26,7 @@ import androidx.core.content.ContextCompat
 import android.content.pm.PackageManager
 import android.Manifest
 import android.os.Build
-import com.google.android.gms.mlkit.vision.codescanner.GmsBarcodeScanning
+import com.google.mlkit.vision.codescanner.GmsBarcodeScanning
 import com.newsharec.app.R
 
 @Composable
@@ -124,7 +125,7 @@ fun ScannerScreen(modifier: Modifier = Modifier) {
                 Text(stringResource(R.string.qr_reader_description), color = MaterialTheme.colorScheme.onSurfaceVariant)
                 Text(qrResult, style = MaterialTheme.typography.bodyMedium)
                 Button(onClick = {
-                    val options = com.google.android.gms.mlkit.vision.codescanner.GmsBarcodeScannerOptions.Builder()
+                    val options = com.google.mlkit.vision.codescanner.GmsBarcodeScannerOptions.Builder()
                         .setBarcodeFormats(com.google.mlkit.vision.barcode.common.Barcode.FORMAT_ALL_FORMATS)
                         .build()
                     GmsBarcodeScanning.getClient(context, options).startScan()
