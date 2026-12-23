@@ -1,6 +1,5 @@
 package com.newsharec.app.ui.screens
 
-import android.app.Activity
 import android.bluetooth.BluetoothManager
 import android.content.Context
 import android.content.Intent
@@ -12,8 +11,6 @@ import android.os.Handler
 import android.os.Looper
 import android.provider.Settings
 import android.hardware.ConsumerIrManager
-import androidx.activity.compose.rememberLauncherForActivityResult
-import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -71,15 +68,6 @@ fun ScannerScreen(modifier: Modifier = Modifier) {
             if (activity != null && nfcAdapter != null) {
                 runCatching { nfcAdapter.disableReaderMode(activity) }
             }
-        }
-    }
-
-    val qrScannerLauncher = rememberLauncherForActivityResult(
-        ActivityResultContracts.StartIntentSenderForResult()
-    ) { result ->
-        if (result.resultCode == Activity.RESULT_OK) {
-            val barcode = GmsBarcodeScanning.getClient(context).getScanResultFromIntent(result.data)
-            qrResult = barcode?.rawValue ?: context.getString(R.string.qr_empty_result)
         }
     }
 
