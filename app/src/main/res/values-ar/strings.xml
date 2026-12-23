@@ -37,4 +37,43 @@
     <string name="scanner_title">أدوات الفحص</string>
     <string name="library_title">مكتبتك</string>
     <string name="module_placeholder">سيتم تنفيذ هذه الوحدة في إصدار قادم.</string>
+
+    <string name="nearby_idle">جاهز للبحث عن الأجهزة القريبة.</string>
+    <string name="share_screen_title">المشاركة القريبة</string>
+    <string name="share_screen_subtitle">انقل الملفات مباشرةً بين أجهزة New ShareC القريبة.</string>
+    <string name="nearby_searching">نجعل هذا الجهاز مرئيًا ونبحث عن الأجهزة القريبة…</string>
+    <string name="nearby_start_failed">تعذر بدء المشاركة القريبة: %1$s</string>
+    <string name="nearby_permission_denied">لم يتم منح أذونات الأجهزة القريبة. لم تبدأ المشاركة.</string>
+    <string name="nearby_confirm_code">تأكد من ظهور رمز التحقق نفسه على الجهازين.</string>
+    <string name="nearby_connected">تم إنشاء الاتصال بنجاح.</string>
+    <string name="nearby_connection_failed">لم يتم إنشاء الاتصال.</string>
+    <string name="nearby_connection_failed_detail">فشل طلب الاتصال: %1$s</string>
+    <string name="nearby_disconnected">تم قطع الاتصال بالجهاز.</string>
+    <string name="nearby_stopped">تم إيقاف البحث عن الأجهزة القريبة.</string>
+    <string name="nearby_not_connected">اتصل بجهاز قريب قبل إرسال الملفات.</string>
+    <string name="nearby_receiving_file">جارٍ استقبال الملف…</string>
+    <string name="nearby_file_saved">تم الحفظ في Downloads/New ShareC: %1$s</string>
+    <string name="nearby_save_failed">تعذر حفظ الملف المستلم: %1$s</string>
+    <string name="nearby_transfer_failed">فشل نقل الملف.</string>
+    <string name="nearby_sending_file">جارٍ الإرسال: %1$s</string>
+    <string name="nearby_send_failed">تعذر إرسال الملف: %1$s</string>
+    <string name="nearby_connected_to">متصل بـ %1$s</string>
+    <string name="nearby_choose_files">اختر الملفات للإرسال</string>
+    <string name="nearby_disconnect">قطع الاتصال</string>
+    <string name="nearby_find_devices">ابحث عن أجهزة قريبة</string>
+    <string name="nearby_stop">إيقاف البحث</string>
+    <string name="nearby_request_from">طلب اتصال من %1$s</string>
+    <string name="nearby_code">رمز التحقق: %1$s</string>
+    <string name="nearby_verify_code_hint">قارن الرمز بالذي يظهر على الجهاز الآخر. اقبل الاتصال فقط إذا تطابق الرمزان وتعرفت على الجهاز.</string>
+    <string name="nearby_request_accepted">تم قبول الطلب. في انتظار الجهاز الآخر…</string>
+    <string name="nearby_request_rejected">تم رفض طلب الاتصال.</string>
+    <string name="nearby_accept">قبول</string>
+    <string name="nearby_reject">رفض</string>
+    <string name="nearby_devices">الأجهزة القريبة</string>
+    <string name="nearby_no_devices">لم يتم العثور على أجهزة بعد. اترك الجهازين بالقرب من بعضهما وافتح New ShareC عليهما.</string>
+    <string name="nearby_device_found">تم العثور على جهاز New ShareC</string>
+    <string name="nearby_requesting">جارٍ طلب الاتصال بـ %1$s…</string>
+    <string name="nearby_connect">اتصال</string>
+    <string name="nearby_safety_note">لا يبدأ النقل إلا بعد موافقة الجهازين والتحقق من تطابق الرمز. تُحفظ الملفات محليًا على الجهاز المستقبِل.</string>
+
 </resources>
