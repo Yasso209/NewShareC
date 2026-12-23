@@ -54,7 +54,7 @@ fun NearbyShareScreen(modifier: Modifier = Modifier) {
     val incomingFiles = remember { mutableMapOf<Long, Payload>() }
 
     fun saveIncomingFile(payload: Payload, displayName: String) {
-        val sourceUri = payload.asFile().asUri()
+        val sourceUri = payload.asFile()?.asUri() ?: throw IOException("Received file is unavailable")
         val resolver = context.contentResolver
         val safeName = displayName.substringAfterLast('/').substringAfterLast('\\')
             .replace(Regex("[^A-Za-z0-9._ -]"), "_").take(100)
