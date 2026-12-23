@@ -76,4 +76,41 @@
     <string name="nearby_connect">اتصال</string>
     <string name="nearby_safety_note">لا يبدأ النقل إلا بعد موافقة الجهازين والتحقق من تطابق الرمز. تُحفظ الملفات محليًا على الجهاز المستقبِل.</string>
 
+
+    <string name="scanner_subtitle">اقرأ وسوم NFC العامة، وامسح رموز QR، وتحقق من مكونات الاتصال المدعومة.</string>
+    <string name="nfc_ready">جاهز لفحص وسم NFC قريب.</string>
+    <string name="nfc_reader_title">قارئ وسوم NFC</string>
+    <string name="nfc_reader_description">يقرأ نصوص وروابط NDEF العامة فقط، ولا ينسخ بيانات الدخول أو بيانات البطاقات المحمية.</string>
+    <string name="nfc_no_hardware">الجهاز لا يحتوي على مكوّن NFC معروف.</string>
+    <string name="nfc_unavailable">تقنية NFC غير متاحة أو متوقفة. راجع إعدادات الجهاز.</string>
+    <string name="open_nfc_settings">فتح إعدادات NFC</string>
+    <string name="nfc_waiting">قرّب وسم NFC مدعومًا من ظهر الهاتف…</string>
+    <string name="nfc_stop">إيقاف الفحص</string>
+    <string name="nfc_scan_tag">فحص وسم NFC</string>
+    <string name="nfc_tag_detected">تم اكتشاف وسم. التقنيات: %1$s. لم يتم العثور على نص أو رابط NDEF عام.</string>
+    <string name="nfc_tag_data">تم اكتشاف وسم. التقنيات: %1$s\nبيانات NDEF العامة:\n%2$s</string>
+    <string name="nfc_no_ndef">لا يحتوي هذا الوسم على رسالة NDEF عامة قابلة للقراءة.</string>
+    <string name="nfc_read_error">تعذرت قراءة رسالة NDEF العامة.</string>
+    <string name="qr_not_scanned">لم يتم مسح أي رمز QR أو باركود بعد.</string>
+    <string name="qr_reader_title">قارئ QR والباركود</string>
+    <string name="qr_reader_description">يستخدم Google Code Scanner لإدارة الكاميرا من خلال خدمات Google Play.</string>
+    <string name="qr_scan_button">امسح رمزًا</string>
+    <string name="qr_empty_result">لا يحتوي الرمز على نص قابل للقراءة.</string>
+    <string name="qr_cancelled">تم إلغاء الفحص.</string>
+    <string name="qr_error">خطأ في الفاحص: %1$s</string>
+    <string name="device_signals_title">إمكانات الجهاز</string>
+    <string name="ir_available">تم اكتشاف مرسل أشعة تحت الحمراء.</string>
+    <string name="ir_unavailable">لم يتم اكتشاف مرسل أشعة تحت الحمراء.</string>
+    <string name="ir_description">هذا الإصدار يتحقق من وجود المكوّن فقط، ولا يرسل أوامر للتحكم عن بُعد بعد.</string>
+    <string name="status_not_checked">لم يتم الفحص</string>
+    <string name="status_unknown">غير معروف</string>
+    <string name="bluetooth_status">البلوتوث: %1$s</string>
+    <string name="bt_not_supported">غير مدعوم</string>
+    <string name="bt_enabled">مفعّل</string>
+    <string name="bt_disabled">متوقف</string>
+    <string name="bt_permission_denied">لم يتم منح إذن الأجهزة القريبة.</string>
+    <string name="check_bluetooth">فحص حالة البلوتوث</string>
+    <string name="open_bluetooth_settings">إعدادات البلوتوث</string>
+    <string name="open_wifi_settings">إعدادات الواي فاي</string>
+
 </resources>
