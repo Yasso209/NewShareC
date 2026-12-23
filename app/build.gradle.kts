@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "com.newsharec.app"
-    compileSdk = 37
+    compileSdk = 36
     defaultConfig {
         applicationId = "com.newsharec.app"
         minSdk = 26
