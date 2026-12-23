@@ -76,4 +76,41 @@
     <string name="nearby_connect">Connect</string>
     <string name="nearby_safety_note">Transfers begin only after both devices accept and verify the connection code. Files are saved locally on the receiving device.</string>
 
+
+    <string name="scanner_subtitle">Read public NFC tags, scan QR codes, and check supported radio hardware.</string>
+    <string name="nfc_ready">Ready to scan a nearby NFC tag.</string>
+    <string name="nfc_reader_title">NFC tag reader</string>
+    <string name="nfc_reader_description">Reads public NDEF text and web links only. It does not copy access credentials or protected card data.</string>
+    <string name="nfc_no_hardware">This device does not report NFC hardware.</string>
+    <string name="nfc_unavailable">NFC is unavailable or turned off. Check device settings.</string>
+    <string name="open_nfc_settings">Open NFC settings</string>
+    <string name="nfc_waiting">Hold a supported NFC tag near the back of your phone…</string>
+    <string name="nfc_stop">Stop scanning</string>
+    <string name="nfc_scan_tag">Scan NFC tag</string>
+    <string name="nfc_tag_detected">Tag detected. Technologies: %1$s. No public NDEF text or link found.</string>
+    <string name="nfc_tag_data">Tag detected. Technologies: %1$s\nPublic NDEF data:\n%2$s</string>
+    <string name="nfc_no_ndef">This tag has no readable public NDEF message.</string>
+    <string name="nfc_read_error">The public NDEF message could not be read.</string>
+    <string name="qr_not_scanned">No QR or barcode scanned yet.</string>
+    <string name="qr_reader_title">QR and barcode scanner</string>
+    <string name="qr_reader_description">Uses Google Code Scanner. The scanner handles camera access through Google Play services.</string>
+    <string name="qr_scan_button">Scan a code</string>
+    <string name="qr_empty_result">The code did not contain readable text.</string>
+    <string name="qr_cancelled">Scan cancelled.</string>
+    <string name="qr_error">Scanner error: %1$s</string>
+    <string name="device_signals_title">Device capabilities</string>
+    <string name="ir_available">Infrared emitter detected.</string>
+    <string name="ir_unavailable">No infrared emitter detected.</string>
+    <string name="ir_description">This version checks hardware availability only. It does not send remote-control commands yet.</string>
+    <string name="status_not_checked">Not checked</string>
+    <string name="status_unknown">Unknown</string>
+    <string name="bluetooth_status">Bluetooth: %1$s</string>
+    <string name="bt_not_supported">Not supported</string>
+    <string name="bt_enabled">On</string>
+    <string name="bt_disabled">Off</string>
+    <string name="bt_permission_denied">Nearby devices permission not granted.</string>
+    <string name="check_bluetooth">Check Bluetooth status</string>
+    <string name="open_bluetooth_settings">Bluetooth settings</string>
+    <string name="open_wifi_settings">Wi-Fi settings</string>
+
 </resources>
