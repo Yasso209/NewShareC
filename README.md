@@ -2,70 +2,70 @@
 
 **Connect. Scan. Share.**
 
-New ShareC is an Android connectivity toolkit concept that brings nearby file sharing and practical connection utilities together in one app.
+New ShareC is an Android connectivity toolkit with a focus on nearby file sharing and practical local-device tools.
 
-## Current status
+## Current release candidate
 
-`0.1.0 — Foundation`
+`0.1.0 — Installable debug beta`
 
-Included in this first build:
-- Animated brand intro: `NewShareC` resolves into `NFC`.
-- First-launch intro with a replay option in Settings.
-- English and Arabic app resources, including RTL support.
-- Dark, Light, and System theme preferences.
-- A starter dashboard for the planned tools.
-- Android CI workflow that builds a debug APK.
+### Implemented in this build
 
-Not implemented yet:
-- Actual Nearby Connections file transfers.
-- NFC tag reader/writer.
-- Bluetooth discovery.
-- Wi-Fi information tools.
-- Infrared control.
-- QR and barcode scanning.
-- Local library and export/import.
+- Native Jetpack Compose animated intro based on the supplied NewShareC → NFC concept.
+- Arabic and English resources with RTL layout support.
+- Dark, Light, and System appearance settings.
+- Nearby Connections peer-to-peer discovery and connection.
+- Connection requests require user acceptance; compare the verification digits on both devices before accepting.
+- Select and send one or more files to the connected device.
+- Received files are saved under `Downloads/New ShareC` on Android 10+.
+- NFC Reader Mode for public NDEF text and URI records.
+- QR and barcode scanning using Google Code Scanner.
+- Bluetooth status check and shortcuts to Android Bluetooth and Wi-Fi settings.
+- Infrared hardware availability detection.
+
+### Not yet implemented
+
+- Infrared remote-control transmission and customizable remote profiles.
+- Advanced Wi-Fi/network diagnostics.
+- A browsable local file library and transfer history.
+- Folder transfer and background/resumable transfers.
+- NFC writing or support for protected access/payment credentials. Protected credentials are intentionally out of scope.
+
+This is an early beta. The project has passed the GitHub Actions debug APK build, but device-to-device transfer, NFC reading, and scanning still need hands-on testing across physical devices.
 
 ## Brand intro
 
-The intro follows the supplied creative reference:
-1. The complete `NewShareC` wordmark appears letter by letter.
-2. `ewShare` fades, contracts, and disappears.
-3. The teal `F` drops from above and settles between `N` and `C`.
-4. The result reads `NFC`.
-5. Teal signal rings pulse behind the mark.
-6. The tagline and product description appear.
+The intro is implemented in native Jetpack Compose:
+1. The full `NewShareC` wordmark appears.
+2. `ewShare` fades and contracts away, leaving `N` and `C`.
+3. A turquoise `F` drops between them to form `NFC`.
+4. Soft signal rings pulse behind the mark.
+5. The tagline and product description appear.
 
-The animation is implemented in native Jetpack Compose, not as a prerecorded video. It plays on the first app launch and can be replayed from Settings.
+It plays on first launch and can be replayed from Settings.
 
 ## Development stack
 
-- Kotlin with Android Gradle Plugin built-in Kotlin support
-- Jetpack Compose + Material 3
-- AppCompat per-app language settings
-- SharedPreferences for this small foundation-stage preferences set
-- Minimum Android API: 26
+- Kotlin and Jetpack Compose + Material 3
+- Android Gradle Plugin `9.5.0`
+- Gradle `9.6.0`
+- Android compile SDK `36`, minimum SDK `26`
+- Google Nearby Connections
+- Google Code Scanner
+- Android NFC Reader Mode
 
 ## Build
 
-Open this folder in a recent Android Studio version with JDK 17 and Android SDK Platform 37 installed.
+Open this folder in Android Studio with JDK 17 and Android SDK Platform 36 installed.
 
-This source archive intentionally does not bundle the Gradle Wrapper JAR. On Windows, run the included PowerShell helper once from the project root to download the official Gradle distribution, verify its SHA-256 checksum, and generate the wrapper files:
+This repository does not bundle the Gradle Wrapper JAR. On Windows, run the included helper from the project root to download the official Gradle distribution, verify its SHA-256 checksum, and generate the wrapper files:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\scripts\setup-gradle-wrapper.ps1
 ```
 
-Then reopen/sync the project in Android Studio.
+Then sync the project in Android Studio.
 
-The project uses:
-- Android Gradle Plugin `9.5.0`
-- Gradle `9.6.0`
-- Compose BOM `2026.09.00`
-- Kotlin Compose compiler plugin `2.5.0`
-
-Sync Gradle, then run the `app` configuration on an Android device or emulator.
-
-To build from a terminal with Gradle 9.6.0 installed:
+To build with Gradle 9.6.0 installed:
 
 ```bash
 gradle --no-daemon assembleDebug
@@ -77,10 +77,8 @@ The debug APK is written to:
 app/build/outputs/apk/debug/app-debug.apk
 ```
 
-## Repository
-
-Suggested public repository name: `NewShareC`
+GitHub Actions builds the debug APK on pushes and pull requests to `main`, and uploads it as the `New-ShareC-debug-apk` workflow artifact.
 
 ## Safety and platform behavior
 
-Hardware capabilities are detected per device in later modules. The app will not silently turn on radios, connect to unknown devices, or transfer files without user-visible consent. Sharing will use Android-supported nearby communication APIs and explicit pairing/acceptance.
+New ShareC does not silently enable radios or connect to unknown devices. Nearby transfers require explicit connection acceptance and matching verification digits. NFC support reads public NDEF text/URI content only; protected access and payment credentials are not copied.
